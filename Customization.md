@@ -1,0 +1,20 @@
+Certain aspects of TF2BD can be customized either in the tool or by editing the configuration files. All config files are JSON and have schemas (allows autocomplete/validation). I personally recommend [Visual Studio Code](https://code.visualstudio.com/).
+
+## Local settings
+Settings such as your SteamID and tf directory are stored in `cfg/settings.json`. Most of these settings can be configured from within the tool by opening "Settings" from the top left.
+
+![image](https://user-images.githubusercontent.com/6569500/83920663-91d34680-a731-11ea-8964-1348406c29e8.png)
+
+Scoreboard colors can be modified by clicking on the squares above the scoreboard.
+
+![image](https://user-images.githubusercontent.com/6569500/83920577-63556b80-a731-11ea-8c27-5b0e5023052b.png)
+
+## Marked Players List
+
+Inside the tool, you can right click on players on the scoreboard to manually (un)mark them with the various tags.
+
+The list of cheaters is stored in `cfg/playerlist.json`. The tool also loads any files matching the wildcard `cfg/playerlist.*.json`. The official list of cheaters (aka the list maintained by me) is stored in `cfg/playerlist.official.json`. It is recommended that you do not modify this file, since otherwise you will have to manually merge changes when updating. 
+
+## Auto detection rules
+
+Most cheater bots are extremely low-effort and can be easily automatically detected. The rules for detection are in `cfg/rules.json`. Like `cfg/playerlist.json`, rules are also loaded from all files matching the wildcard `cfg/rules.*.json`. It is also not recommended to modify the official list in `rules.official.json`.
