@@ -1,5 +1,14 @@
 Certain aspects of TF2BD can be customized either in the tool or by editing the configuration files. All config files are JSON and have schemas (allows autocomplete/validation). I personally recommend [Visual Studio Code](https://code.visualstudio.com/).
 
+## Third-party Player Lists
+
+**Third party player lists may have false positives. Since I do not maintain the lists, I cannot personally vouch for them. However, in my experience they are generally accurate.**
+
+In addition to the local `playerlist.json` and the official `playerlist.official.json`, some users maintain their own playerlists. These lists will automatically update every time the tool is started (assuming you have "Allow Internet Connectivity" enabled in the settings). You can "install" these lists by saving them under `cfg/playerlist.<somename>.json`.
+
+* [TF2BD "Trusted" list](https://tf2bdd.pazer.us/v1/steamids) - List of cheaters contributed to by those with the "Trusted" role in the TF2 Bot Detector discord.
+* [wgetJane's biglist](https://gist.githubusercontent.com/wgetJane/0bc01bd46d7695362253c5a2fa49f2e9/raw/playerlist.biglist.json) - List of bot accounts maintained by wget#0242 on discord.
+
 ## Local settings
 Settings such as your SteamID and tf directory are stored in `cfg/settings.json`. Most of these settings can be configured from within the tool by opening "Settings" from the top left.
 
