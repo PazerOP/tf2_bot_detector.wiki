@@ -24,9 +24,15 @@ This program requires [Microsoft Visual C++ Redistributable for Visual Studio 20
 
 Currently the program does not self update. You can update the program by extracting the new zip over the existing folder. You could also delete the old version and follow the installation instructions again.
 
+### Help! The tool wont open!
+
+Make sure you have [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link] installed. If you just installed it make to to restart your computer after to finish the installation. For further assistance either open an [issue][issues-url] on github or join our [discord][discord-link] for faster, community based support.
+
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [releases-link]: https://github.com/PazerOP/tf2_bot_detector/releases
+[issues-link]: https://github.com/PazerOP/tf2_bot_detector/issues
+[discord-link]: https://discord.gg/W8ZSh3Z
 [zip-image]: https://i.imgur.com/ZeCuUul.png
 [mscr-link]: https://aka.ms/vs/16/release/vc_redist.x64.exe
 [mscr86-link]: https://aka.ms/vs/16/release/vc_redist.x86.exe
