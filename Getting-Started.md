@@ -15,7 +15,9 @@ This program requires [Microsoft Visual C++ Redistributable for Visual Studio 20
 
 #### Video
 
-[![video](https://i.imgur.com/AgvjqYJ.png)](https://www.youtube.com/watch?v=MbFDUmsUakQ "How to install TF2 Bot Detector")
+<!-- ffmpeg -i install.mp4 -vf "fps=10,scale=-1:400:flags=lanczos,drawtext=text='Click for higher quality':fontcolor=white:fontsize=24:box=1:boxcolor=black@0.5:font=Arial:boxborderw=5: x=(w-text_w)/2: y=(h-text_h)*(6/7)" -c:v pam -f image2pipe - | magick convert -delay 10 -loop 0 -monitor -layers optimize - install_400_text.gif -->
+
+[![video](https://user-images.githubusercontent.com/6569500/88974655-d8df4300-d26d-11ea-8258-d4527a327b9f.gif)](https://www.youtube.com/watch?v=MbFDUmsUakQ "How to install TF2 Bot Detector")
 
 ### How to use
 
