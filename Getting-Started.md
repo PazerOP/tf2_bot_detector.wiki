@@ -13,6 +13,10 @@ This program requires [Microsoft Visual C++ Redistributable for Visual Studio 20
    ![zip image][zip-image]
 3. Extract the zip in any location outside of your tf directory
 
+#### Video
+
+[![video](https://i.imgur.com/AgvjqYJ.png)](https://www.youtube.com/watch?v=MbFDUmsUakQ "How to install TF2 Bot Detector")
+
 ### How to use
 
 1. Run tf2_bot_detector.exe before TF2
