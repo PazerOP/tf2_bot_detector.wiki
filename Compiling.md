@@ -12,7 +12,7 @@ TF2 Bot Detector currently only works on MSVC and Windows, but support for Linux
     2. `cd vcpkg`
     3. `bootstrap-vcpkg.bat`
 3. Install the required packages for TF2 Bot Detector:\
-    `vcpkg install SDL2 openSSL glbinding cpp-httplib libzippp cppcoro --triplet x64-windows`
+    `vcpkg install SDL2 openSSL glbinding cpp-httplib libzippp fmt discord-game-sdk --triplet x64-windows`
 4. Download the TF2 Bot Detector source code:
     1. `git clone https://github.com/PazerOP/tf2_bot_detector.git --recursive`
     2. `cd tf2_bot_detector`
