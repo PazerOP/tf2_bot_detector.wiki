@@ -20,32 +20,37 @@ TF2 Bot Detector currently only works on MSVC and Windows, but support for Linux
 ```batch
 @ECHO OFF
 
+REM Don't leak environment variables
+SETLOCAL
+
 ECHO Downloading vcpkg...
-git clone https://github.com/Microsoft/vcpkg.git
+git clone --depth=1 https://github.com/Microsoft/vcpkg.git vcpkg
 
 ECHO Setting up vcpkg...
-cd vcpkg
-CALL bootstrap-vcpkg.bat
+CD vcpkg
 SET VCPKG_ROOT=%CD%
+CALL bootstrap-vcpkg.bat
 
 ECHO Installing dependencies for TF2 Bot Detector...
 vcpkg install SDL2 openSSL glbinding cpp-httplib libzippp fmt discord-game-sdk --triplet x64-windows
 
 ECHO Downloading TF2 Bot Detector source...
-cd ..\
-git clone https://github.com/PazerOP/tf2_bot_detector.git --recursive
-
-ECHO Configuring TF2 Bot Detector...
-cd tf2_bot_detector
-REM Perform an out-of-source build
-mkdir build
-cd build
-cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake
+CD ..\
+git clone --depth=1 https://github.com/PazerOP/tf2_bot_detector.git tf2_bot_detector --recursive
 
 ECHO Compiling TF2 Bot Detector...
+CD tf2_bot_detector
+MKDIR build
+CD build
+cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake
 cmake --build . --config Release
+
+ECHO Copying default configuration...
+XCOPY /E /Y ..\staging\* Release
 
 ECHO Opening compiled output...
 explorer "%CD%\Release"
-pause
+
+PAUSE
+ENDLOCAL
 ```
