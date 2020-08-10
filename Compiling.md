@@ -34,32 +34,29 @@ IF EXIST tf2_bot_detector (
 		CD tf2_bot_detector
 )
 
-ECHO Setting up vcpkg...
-	PUSHD submodules\vcpkg
-		SET VCPKG_ROOT=%CD%
-		CALL bootstrap-vcpkg.bat
-		IF %ERRORLEVEL% NEQ 0 EXIT /B
-
-		ECHO Installing dependencies for TF2 Bot Detector...
-		vcpkg install @../../vcpkg_packages.txt
-		IF %ERRORLEVEL% NEQ 0 EXIT /B
-	POPD
+REM Set up vcpkg for the project
+CALL vcpkg_setup.bat
+IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 ECHO Compiling TF2 Bot Detector...
 	RMDIR /S /Q build
 	MKDIR build
 	CD build
-	cmake -A Win32 -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=..\submodules\vcpkg\scripts\buildsystems\vcpkg.cmake ../
+	cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=%VCPKG_ROOT%\scripts\buildsystems\vcpkg.cmake ../
 	IF %ERRORLEVEL% NEQ 0 EXIT /B
 	cmake --build . --config Release
 	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
+PUSHD ..\staging
+	SET STAGING_DIR=%CD%
+POPD
+
 ECHO Copying default configuration...
-	XCOPY /E /Y ..\staging\* Release
+	XCOPY /E /Y Release\* "%STAGING_DIR%"
 	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 ECHO Opening compiled output...
-	explorer "%CD%\Release"
+	explorer "%STAGING_DIR%"
 	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 PAUSE
