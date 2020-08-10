@@ -22,34 +22,45 @@ TF2 Bot Detector currently only works on MSVC and Windows, but support for Linux
 
 REM Don't leak environment variables
 SETLOCAL
-
-ECHO Downloading vcpkg...
-git clone --depth=1 https://github.com/Microsoft/vcpkg.git vcpkg
+IF EXIST tf2_bot_detector (
+	ECHO Updating TF2 Bot Detector source...
+		CD tf2_bot_detector
+		git pull
+		IF %ERRORLEVEL% NEQ 0 EXIT /B
+) else (
+	ECHO Downloading TF2 Bot Detector source...
+		git clone --depth=1 https://github.com/PazerOP/tf2_bot_detector.git tf2_bot_detector --recursive
+		IF %ERRORLEVEL% NEQ 0 EXIT /B
+		CD tf2_bot_detector
+)
 
 ECHO Setting up vcpkg...
-CD vcpkg
-SET VCPKG_ROOT=%CD%
-CALL bootstrap-vcpkg.bat
+	PUSHD submodules\vcpkg
+		SET VCPKG_ROOT=%CD%
+		CALL bootstrap-vcpkg.bat
+		IF %ERRORLEVEL% NEQ 0 EXIT /B
 
-ECHO Installing dependencies for TF2 Bot Detector...
-vcpkg install SDL2 openSSL glbinding cpp-httplib libzippp fmt discord-game-sdk --triplet x64-windows
-
-ECHO Downloading TF2 Bot Detector source...
-CD ..\
-git clone --depth=1 https://github.com/PazerOP/tf2_bot_detector.git tf2_bot_detector --recursive
+		ECHO Installing dependencies for TF2 Bot Detector...
+		vcpkg install @../../vcpkg_packages.txt
+		IF %ERRORLEVEL% NEQ 0 EXIT /B
+	POPD
 
 ECHO Compiling TF2 Bot Detector...
-CD tf2_bot_detector
-MKDIR build
-CD build
-cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=..\..\vcpkg\scripts\buildsystems\vcpkg.cmake
-cmake --build . --config Release
+	RMDIR /S /Q build
+	MKDIR build
+	CD build
+	cmake -A Win32 -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=..\submodules\vcpkg\scripts\buildsystems\vcpkg.cmake ../
+	IF %ERRORLEVEL% NEQ 0 EXIT /B
+	cmake --build . --config Release
+	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 ECHO Copying default configuration...
-XCOPY /E /Y ..\staging\* Release
+	XCOPY /E /Y ..\staging\* Release
+	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 ECHO Opening compiled output...
-explorer "%CD%\Release"
+	explorer "%CD%\Release"
+	IF %ERRORLEVEL% NEQ 0 EXIT /B
 
 PAUSE
 ENDLOCAL
