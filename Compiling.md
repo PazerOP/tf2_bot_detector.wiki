@@ -25,11 +25,11 @@ SETLOCAL
 IF EXIST tf2_bot_detector (
 	ECHO Updating TF2 Bot Detector source...
 		CD tf2_bot_detector
-		git pull
+		git pull --recurse-submodules
 		IF %ERRORLEVEL% NEQ 0 EXIT /B
 ) else (
 	ECHO Downloading TF2 Bot Detector source...
-		git clone --depth=1 https://github.com/PazerOP/tf2_bot_detector.git tf2_bot_detector --recursive
+		git clone --depth=1 https://github.com/PazerOP/tf2_bot_detector.git tf2_bot_detector --recurse-submodules
 		IF %ERRORLEVEL% NEQ 0 EXIT /B
 		CD tf2_bot_detector
 )
