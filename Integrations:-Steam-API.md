@@ -1,5 +1,37 @@
 <!-- THIS URL IS HARDCODED INTO THE TOOL IN ImGui_TF2BotDetector.cpp. DO NOT CHANGE THE PAGE TITLE -->
+There are several Steam Web APIs. The one that is used by TF2BD is called ```ISteamUser```. It provides information about Steam user accounts. This information includes but is not limited to player bans, friends, owned games, and play time. You can read more about this API [here][ISteamUser-docs] and [here][webApi-Docs].
 
-TODO: Explain what the Steam API integration is used for, and step-by-step API key generation.
+TF2BD will attempt to obtain the following information using the API:
+* Accounts on your friends list
+* Steam name and avatar of users in your game
+* Any VAC bans on users in your game
+* Play time of users in your game
+* Age of user accounts in your game
+* The status of user profiles in your game
 
-https://steamcommunity.com/dev/apikey
+This information is displayed in a tool tip when you hover over users in the main window of the tool. If there is a user with a VAC ban in your game, their name will have a small white VAC shield next to their name. If there is a user in your game that is on your friends list in your game, their name will have a small heart next to it.
+
+## How to generate and use your Steam Web API key
+
+> This key is considered similar to a password. Do not share it with others.
+
+1. Go to https://steamcommunity.com/dev/apikey and log in
+
+   ![][pre-registration]
+
+2. Enter botdetector.tf as the domain name
+3. Click Register
+
+   ![][post-registration]
+
+4. Copy and paste your new key into the "Steam API Key" field in settings
+
+   ![][settings-image]
+
+You can revoke (this is useful if you accidentally share it) your API key at any time by going to https://steamcommunity.com/dev/apikey and clicking "Revoke My Steam Web API Key"
+
+[ISteamUser-docs]: https://developer.valvesoftware.com/wiki/Steam_Web_API
+[webApi-Docs]: https://steamcommunity.com/dev
+[pre-registration]: https://i.imgur.com/mzsV9Ut.png
+[post-registration]: https://i.imgur.com/IJPgFAL.png
+[settings-image]: https://i.imgur.com/jP8g06c.png
