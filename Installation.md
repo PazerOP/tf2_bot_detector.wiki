@@ -15,13 +15,13 @@ If you do not have access to the Microsoft Store, you can install TF2 Bot Detect
 ```ps
 Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle" `
                 -ForceApplicationShutdown `
-                -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/latest/vcredist.x64.msix"
+                -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/vcredist.x64.msix"
 ```
 #### x86
 ```ps
 Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle" `
                 -ForceApplicationShutdown `
-                -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/latest/vcredist.x86.msix"
+                -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/vcredist.x86.msix"
 ```
 
 [latest-public-appinstaller]: https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle
