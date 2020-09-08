@@ -13,13 +13,13 @@
 If you do not have access to the Microsoft Store, you can install TF2 Bot Detector by running these PowerShell commands:
 #### x64
 ```ps
-Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle" `
+Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle" `
                 -ForceApplicationShutdown `
                 -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/vcredist.x64.msix"
 ```
 #### x86
 ```ps
-Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle" `
+Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle" `
                 -ForceApplicationShutdown `
                 -DependencyPath "https://tf2bd-util.pazer.us/AppInstaller/vcredist.x86.msix"
 ```
