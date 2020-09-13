@@ -62,3 +62,4 @@ ECHO Opening compiled output...
 PAUSE
 ENDLOCAL
 ```
+There are several build flags. You can seem them [here](https://github.com/PazerOP/tf2_bot_detector/blob/master/CMakeLists.txt).
