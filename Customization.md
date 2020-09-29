@@ -8,7 +8,7 @@ In addition to the local `playerlist.json` and the official `playerlist.official
 
 * [TF2BD "Trusted" list](https://tf2bdd.pazer.us/v1/steamids) - List of cheaters contributed to by those with the "Trusted" role in the TF2 Bot Detector discord.
 * [wgetJane's biglist](https://gist.githubusercontent.com/wgetJane/0bc01bd46d7695362253c5a2fa49f2e9/raw/playerlist.biglist.json) - List of bot accounts maintained by wget#0242 on discord.
-* [milenko list](https://github.com/incontestableness/milenko/blob/master/playerlist.milenko-list.json) - List of players who have broadcasted their usage of cathook to the rest of the server.
+* [milenko list](https://raw.githubusercontent.com/incontestableness/milenko/master/playerlist.milenko-list.json) - List of players who have broadcasted their usage of cathook to the rest of the server.
 
 ## Local settings
 Settings such as your SteamID and tf directory are stored in `cfg/settings.json`. Most of these settings can be configured from within the tool by opening "Settings" from the top left.
