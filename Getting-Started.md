@@ -1,45 +1,36 @@
-These instructions will give a quick overview of getting started with TF2BD.
-
-### Prerequisites
-
->A note about 64 bit vs 32 bit: If your computer was made after 2011 it is 64 bit and you should use the 64 bit version.
-
-This program requires [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link] ([32bit version available here][mscr86-link])
+These instructions will give a quick overview of getting started with TF2BD. There is also a (very slightly out of date, but still useable) video by CrazyGunman#6724 [here][install-video].
 
 ### Installation
 
-1. Go to the [releases page][releases-link]
-2. Download the zip
-   ![zip image][zip-image]
-3. Extract the zip in any location outside of your tf directory
+#### Automatic Install
 
-#### Video
+If you are using Windows 10 1809 or newer, just click this link: [Install][msix-install-link]
 
-<!-- ffmpeg -i install.mp4 -vf "fps=10,scale=-1:400:flags=lanczos,drawtext=text='Click for higher quality':fontcolor=white:fontsize=24:box=1:boxcolor=black@0.5:font=Arial:boxborderw=5: x=(w-text_w)/2: y=(h-text_h)*(6/7)" -c:v pam -f image2pipe - | magick convert -delay 10 -loop 0 -monitor -layers optimize - install_400_text.gif -->
+#### Manual/Portable Install
 
-[![video](https://user-images.githubusercontent.com/6569500/88974655-d8df4300-d26d-11ea-8258-d4527a327b9f.gif)](https://www.youtube.com/watch?v=MbFDUmsUakQ "How to install TF2 Bot Detector")
+1. Download and install the [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link]
+2. Download the [latest release][latest-64] ([32bit version][latest-86])
+3. Extract the zip in any location inside of your user folder (e.g. Downloads, Documents)
 
 ### How to use
 
 1. Run tf2_bot_detector.exe before TF2
 2. On first run it will ask you if you would like to allow internet connectivity and if you would like to be notified of future updates. Both are highly recommended
+3. It is strongly recommended to set up your Steam Web API key. More information can be found [here][api-wiki]
 
 >Note: The tool should automatically determine your steamID and tf2 directory. If for whatever reason they are not detected correctly you can override the generated values in the settings menu
 
 ### How to update
 
-Currently the program does not self update. You can update the program by extracting the new zip over the existing folder. You could also delete the old version and follow the installation instructions again.
+The installed version can self update, however you can also just click the install link again to manually update if something goes wrong.
 
-### Help! The tool wont open!
+Currently the portable version does not self update. You can update the program by extracting the new zip over the existing folder. You could also delete the old version and follow the installation instructions again.
 
-Make sure you have [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link] installed. If you just installed it make to to restart your computer after to finish the installation. For further assistance either open an [issue][issues-link] on github or join our [discord][discord-link] for faster, community based support.
+>Note: Player lists and rule sets are updated separately from the tool itself. As long as internet connectivity is allowed those lists will be updated
 
 <!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[releases-link]: https://github.com/PazerOP/tf2_bot_detector/releases
-[issues-link]: https://github.com/PazerOP/tf2_bot_detector/issues
-[discord-link]: https://discord.gg/W8ZSh3Z
-[zip-image]: https://i.imgur.com/ZeCuUul.png
 [mscr-link]: https://aka.ms/vs/16/release/vc_redist.x64.exe
 [mscr86-link]: https://aka.ms/vs/16/release/vc_redist.x86.exe
-[releases-link]: https://github.com/PazerOP/tf2_bot_detector/releases
+[msix-install-link]: https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle
+[install-video]: https://www.youtube.com/watch?v=MbFDUmsUakQ
+[api-wiki]: https://github.com/PazerOP/tf2_bot_detector/wiki/Integrations:-Steam-API
