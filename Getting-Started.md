@@ -2,7 +2,7 @@ These instructions will give a quick overview of getting started with TF2BD. The
 
 ### Installation
 
-#### Automatic Install
+#### "One-Click" Installation
 
 If you are using Windows 10 1809 or newer, just click this link: [Install][msix-install-link]
 
@@ -11,6 +11,10 @@ If you are using Windows 10 1809 or newer, just click this link: [Install][msix-
 1. Download and install the [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link]
 2. Download the [latest release][latest-64] ([32bit version][latest-86])
 3. Extract the zip in any location inside of your user folder (e.g. Downloads, Documents)
+
+#### Advanced Installation
+
+If you would like more information about installation or the above options are not quite what you need, visit the more detailed and technical [installation wiki][installation-wiki]
 
 ### How to use
 
@@ -34,3 +38,4 @@ Currently the portable version does not self update. You can update the program 
 [msix-install-link]: https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle
 [install-video]: https://www.youtube.com/watch?v=MbFDUmsUakQ
 [api-wiki]: https://github.com/PazerOP/tf2_bot_detector/wiki/Integrations:-Steam-API
+[installation-wiki]: https://github.com/PazerOP/tf2_bot_detector/wiki/Installation
