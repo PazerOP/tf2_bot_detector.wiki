@@ -1,4 +1,6 @@
-Welcome to the tf2_bot_detector wiki!
+Welcome to the tf2_bot_detector wiki! Below are some frequently asked questions and to the right you can find more pages
+
+
 <!-- FAQ -->
 ## FAQ
 
@@ -49,4 +51,3 @@ Take a look at the [wiki][wiki-link]. There is not a ton there right now but tha
 [mscr86-link]: https://aka.ms/vs/16/release/vc_redist.x86.exe
 [wiki-customization-link]: https://github.com/PazerOP/tf2_bot_detector/wiki/Customization
 [wiki-installation-link]: https://github.com/PazerOP/tf2_bot_detector/wiki/Getting-Started
-[install-video]: https://www.youtube.com/watch?v=MbFDUmsUakQ
