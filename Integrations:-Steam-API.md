@@ -13,7 +13,8 @@ This information is displayed in a tool tip when you hover over users in the mai
 
 ## How to generate and use your Steam Web API key
 
-> This key is considered similar to a password. Do not share it with others.
+### **Do not share your Your Steam Web API key** 
+### Your Steam Web API key is not like your Steam username/password, and will not allow anyone to log into or steal your account. The reason it should not be shared is for privacy reasons: it allows you to view steamcommunity.com as the user who created the Steam API key. If you or your friends have information on their profiles that is set to "Friends Only", anyone with your Steam Web API key would be able to view that information.
 
 1. Go to https://steamcommunity.com/dev/apikey and log in
 
@@ -29,8 +30,6 @@ This information is displayed in a tool tip when you hover over users in the mai
    ![][settings-image]
 
 If you accidentally share your Steam Web API key, you can revoke it at any time by going to https://steamcommunity.com/dev/apikey and clicking "Revoke My Steam Web API Key". You can then follow the same steps above to generate a new key.
-
-Your Steam Web API key is not like your Steam username/password, and will not allow anyone to log into or steal your account. The reason it should not be shared is for privacy reasons: it allows you to view steamcommunity.com as the user who created the Steam API key. If you or your friends have information on their profiles that is set to "Friends Only", anyone with your Steam Web API key would be able to view that information.
 
 [ISteamUser-docs]: https://developer.valvesoftware.com/wiki/Steam_Web_API
 [webApi-Docs]: https://steamcommunity.com/dev
