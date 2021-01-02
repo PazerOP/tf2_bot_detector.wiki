@@ -1,4 +1,14 @@
-These instructions will give a quick overview of getting started with TF2BD. There is also a (out of date, but useable) video by CrazyGunman#6724 [here][install-video].
+- [Installation](#installation)
+  - ["One-Click" Installation (recommended)](#one-click-installation-recommended)
+  - [Manual/Portable Install](#manualportable-install)
+  - [Advanced Installation](#advanced-installation)
+- [General Usage](#general-usage)
+  - [How to run the tool](#how-to-run-the-tool)
+  - [First run](#first-run)
+  - [Using the tool](#using-the-tool)
+  - [How to update](#how-to-update)
+- [Common Tweaks](#common-tweaks)
+- [Need Help?](#need-help)
 
 ## Installation
 
@@ -59,6 +69,19 @@ This behavior is disabled on first run to prevent the tool from connecting to th
 
 >Note: Player lists and rule sets are updated separately from the tool itself. As long as internet connectivity is allowed those lists will be updated
 
+## Common Tweaks
+
+TF2BD allows for a fair amount of customization (with even more planned). Currently the most popular community tweak is the addition of community rule lists and player lists. More information about these can be found [here][customization-wiki].
+
+> **Community lists are not maintained by this project!** While being on the official project wiki implies endorsement by the project, ultimately we cannot guarantee quality, accuracy, or truthfulness of any player lists or rule sets. Please use responsibly.
+
+If you are an advanced user you are more than welcome to create your own lists. You should be familiar with json in general before getting started but there are many people in the [discord][discord-link] who would be happy to help.
+
+## Need Help?
+We are here for you!
+
+Join the [discord][discord-link] or open an [issue][open-issue]
+
 <!-- MARKDOWN LINKS & IMAGES -->
 [mscr-link]: https://aka.ms/vs/16/release/vc_redist.x64.exe
 [mscr86-link]: https://aka.ms/vs/16/release/vc_redist.x86.exe
@@ -73,3 +96,6 @@ This behavior is disabled on first run to prevent the tool from connecting to th
 [chat-warning]: https://i.imgur.com/5AJvZJG.png
 [first-launch]: https://i.imgur.com/oic9NbS.png
 [update-image]: https://i.imgur.com/q95NMVy.png
+[customization-wiki]: https://github.com/PazerOP/tf2_bot_detector/wiki/Customization
+[discord-link]: https://discord.gg/W8ZSh3Z
+[open-issue]: https://github.com/PazerOP/tf2_bot_detector/issues/new/choose
