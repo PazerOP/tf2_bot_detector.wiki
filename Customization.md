@@ -10,13 +10,13 @@ Some users maintain their own public player lists and rule sets. These lists wil
 
 > The links here assume you have internet connectivity enabled. If you do not wish to leave internet connectivity on you can turn it off after these are installed. Internet connectivity is *highly* recommended in general.
 
-* [wgetJane's biglist](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/playerlist.biglist.zip) - List of bot accounts maintained by wget#0242 on discord.
-* [Moeb rules](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/rules.beta.zip) - Rule set maintained by moeb#9250 on discord.
-* [Milenko's cathook list](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/playerlist.milenko.zip) - List of players who have broadcasted their usage of cathook to the rest of the server.
+* [wgetJane's biglist](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/playerlist.biglist.zip) - List of bot accounts maintained by wget#0242 on discord. (Unmaintained)
+* [Moeb rules](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/rules.beta.zip) - Rule set maintained by moeb#9250 on discord. (Unmaintained)
+* [Milenko's cathook list](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/playerlist.milenko.zip) - List of players who have broadcasted their usage of cathook to the rest of the server. (Unmaintained)
 * [TF2BD "Trusted" list](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/playerlist.trusted.zip) - List of cheaters contributed to by those with the "Trusted" role in the TF2 Bot Detector discord.
 * [(download all)](https://github.com/ClusterConsultant/TF2BD-Community-Lists/raw/main/All.zip)
 
-Example will all lists installed
+Example with all lists installed
 
 ![Example will all lists installed](https://i.imgur.com/QhvR013.png)
 
