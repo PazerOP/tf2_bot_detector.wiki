@@ -1,4 +1,4 @@
-Certain aspects of TF2BD can be customized either in the tool or by editing the configuration files. All config files are JSON and have schemas (allows autocomplete and validation). [Visual Studio Code](https://code.visualstudio.com/) is recommended for editing JSON.
+Certain aspects of TF2BD can be customized either in the tool or by editing the configuration files. All config files are JSON and have schemas (allows autocomplete and validation). [VScodium](https://vscodium.com/) is recommended for editing JSON.
 
 ## Third-party Player Lists and Rules
 
