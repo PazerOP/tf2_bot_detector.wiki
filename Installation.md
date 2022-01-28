@@ -1,17 +1,3 @@
-## Windows 10 Installer Links
-
-These are one click installs that should work on standard Windows 10 installs.
-
-[Install TF2 Bot Detector][latest-public-appinstaller]
-
-<details>
- <summary>Unstable Builds</summary>
- <ul>
-  <li><a href="https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Preview.msixbundle">Install TF2 Bot Detector - Latest Preview Build</a></li>
-  <li><a href="https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle">Install TF2 Bot Detector - Latest Nightly Build</a></li>
- </ul>
-</details>
-
 ## "Portable" version
 
 If the install links are not working for you, this is the preferred method to use TF2BD.
@@ -61,6 +47,22 @@ Add-AppxPackage -Path "https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundl
 > For a detailed explanation of this command and its usage read [this][addappx-docs]
 
 Some have reported the error `Add-AppxPackage: The 'Add-AppxPackage' command was found in the module 'Appx', but the module could not be loaded. For more information, run 'Import-Module Appx'.`, upon running `Import-Module Appx` the error `Import-Module: Operation is not supported on this platform. (0x80131539)` is received. This has not been solved and not much effort has been put towards solving it since it indicates something has been deeply borked about that windows install. Either delve into madness to try and fix it or use the portable installation. The latter is the official recommendation. If you do the former, report back. What you learn could help someone else.
+
+
+## Windows 10 Installer Links (depreciated)
+> Microsoft continuously changes the rules about UWP apps, and we don't have time to deal with it anymore. So this is no longer supported in any capacity. 
+
+These are one click installs that should work on standard Windows 10 installs.
+
+[Install TF2 Bot Detector][latest-public-appinstaller]
+
+<details>
+ <summary>Unstable Builds</summary>
+ <ul>
+  <li><a href="https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Preview.msixbundle">Install TF2 Bot Detector - Latest Preview Build</a></li>
+  <li><a href="https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Nightly.msixbundle">Install TF2 Bot Detector - Latest Nightly Build</a></li>
+ </ul>
+</details>
 
 
 [latest-public-appinstaller]: https://tf2bd-util.pazer.us/Redirect/AppInstaller?source=https://tf2bd-util.pazer.us/AppInstaller/Public.msixbundle
