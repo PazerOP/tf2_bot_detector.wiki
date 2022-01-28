@@ -1,6 +1,6 @@
 ## "Portable" version
 
-If the install links are not working for you, this is the preferred method to use TF2BD.
+~~If the install links are not working for you,~~ this is the preferred method to use TF2BD.
 
 This version is entirely self contained within its folder (except what it puts in the hl2/tf/custom directory) and can be placed anywhere on your computer that your account has read/write access to (this should be most non-system places). It should not be anywhere in your tf2 install location. Many users just leave it in their download folder.
 
