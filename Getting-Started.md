@@ -1,6 +1,5 @@
 - [Installation](#installation)
-  - ["One-Click" Installation (recommended)](#one-click-installation-recommended)
-  - [Manual/Portable Install](#manualportable-install)
+  - [Typical Install (works for nearly everyone)](#typical-install-works-for-nearly-everyone)
   - [Advanced Installation](#advanced-installation)
 - [General Usage](#general-usage)
   - [How to run the tool](#how-to-run-the-tool)
@@ -12,15 +11,11 @@
 
 ## Installation
 
-### "One-Click" Installation (recommended)
-
-If you are on Windows 10 1809 or newer, just click this link: [Install][msix-install-link]
-
-### Manual/Portable Install
+### Typical Install (works for nearly everyone)
 
 1. Download and install the [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019][mscr-link]
 2. Download the [latest release][latest-64]
-3. Extract the zip in any location inside of your user folder (e.g. Downloads, Documents)
+3. Extract the zip in any location inside your user folder (e.g. Downloads, Documents, Desktop, etc)
 
 ### Advanced Installation
 
@@ -29,9 +24,7 @@ If you would like more information about installation or the above options are n
 ## General Usage
 
 ### How to run the tool
-If you are using the installed version simply launch the app from the shortcut found in your start menu.
-
-If you are using the portable version double click `tf2_bot_detector.exe` in the folder you downloaded from the installation section.
+Double click `tf2_bot_detector.exe` in the folder you downloaded from the installation section.
 
 ### First run
 When you first run the tool it will ask if you would like to allow internet connectivity and which update channel you would like. These can be changed later in the settings menu. The recommended options are automatically selected and you may just click next.
